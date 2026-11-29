@@ -54,12 +54,12 @@ export interface ServiceDetail {
   seoTitle: string;
   seoDescription: string;
   visualType:
-    | 'sites-preview'
-    | 'landing-preview'
-    | 'systems-photo'
-    | 'saas-preview'
-    | 'mobile-photo'
-    | 'software-photo';
+  | 'sites-preview'
+  | 'landing-preview'
+  | 'systems-photo'
+  | 'saas-preview'
+  | 'mobile-photo'
+  | 'software-photo';
   imageSrc?: string;
   imageAlt?: string;
 }
@@ -92,18 +92,15 @@ export interface PageSeoMeta {
 // Dados oficiais da Koreo Tech — substitua pelos dados reais da sua empresa.
 export const COMPANY_INFO = {
   brandName: 'Koreo Tech',
-  email: 'contato@koreotech.com.br',
-  whatsappNumber: '5511999999999', // Apenas dígitos com DDI + DDD
-  whatsappDisplay: '(11) 99999-9999',
+  email: 'koreotech@gmail.com',
+  whatsappNumber: '551298171-3448', // Apenas dígitos com DDI + DDD
+  whatsappDisplay: '12 98171-3448',
   cityState: 'São Paulo — SP',
-  cnpj: '00.000.000/0001-00',
   businessHours: 'Seg a Sex, das 9h às 18h',
   whatsappPrefill:
     'Olá, equipe Koreo Tech! Gostaria de solicitar um orçamento para meu projeto.',
   social: {
-    linkedin: 'https://linkedin.com/company/koreotech',
     instagram: 'https://instagram.com/koreotech',
-    github: 'https://github.com/koreotech',
   },
 };
 

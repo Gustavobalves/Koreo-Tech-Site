@@ -248,9 +248,8 @@ export function ContactPage({
                     }}
                     aria-invalid={Boolean(errors.name)}
                     aria-describedby={errors.name ? 'contact-name-error' : undefined}
-                    className={`mt-2 block min-h-[48px] w-full rounded-md border bg-[#070C19] px-4 py-3 text-base text-white placeholder:text-slate-400 transition-colors duration-150 focus:border-[#3B82F6] focus:outline-none ${
-                      errors.name ? 'border-rose-400/80' : 'border-white/15'
-                    }`}
+                    className={`mt-2 block min-h-[48px] w-full rounded-md border bg-[#070C19] px-4 py-3 text-base text-white placeholder:text-slate-400 transition-colors duration-150 focus:border-[#3B82F6] focus:outline-none ${errors.name ? 'border-rose-400/80' : 'border-white/15'
+                      }`}
                   />
                   {errors.name && (
                     <p
@@ -284,9 +283,8 @@ export function ContactPage({
                     }}
                     aria-invalid={Boolean(errors.email)}
                     aria-describedby={errors.email ? 'contact-email-error' : undefined}
-                    className={`mt-2 block min-h-[48px] w-full rounded-md border bg-[#070C19] px-4 py-3 text-base text-white placeholder:text-slate-400 transition-colors duration-150 focus:border-[#3B82F6] focus:outline-none ${
-                      errors.email ? 'border-rose-400/80' : 'border-white/15'
-                    }`}
+                    className={`mt-2 block min-h-[48px] w-full rounded-md border bg-[#070C19] px-4 py-3 text-base text-white placeholder:text-slate-400 transition-colors duration-150 focus:border-[#3B82F6] focus:outline-none ${errors.email ? 'border-rose-400/80' : 'border-white/15'
+                      }`}
                   />
                   {errors.email && (
                     <p
@@ -353,9 +351,8 @@ export function ContactPage({
                   }}
                   aria-invalid={Boolean(errors.message)}
                   aria-describedby={errors.message ? 'contact-message-error' : undefined}
-                  className={`mt-2 block w-full rounded-md border bg-[#070C19] px-4 py-3 text-base text-white placeholder:text-slate-400 transition-colors duration-150 focus:border-[#3B82F6] focus:outline-none ${
-                    errors.message ? 'border-rose-400/80' : 'border-white/15'
-                  }`}
+                  className={`mt-2 block w-full rounded-md border bg-[#070C19] px-4 py-3 text-base text-white placeholder:text-slate-400 transition-colors duration-150 focus:border-[#3B82F6] focus:outline-none ${errors.message ? 'border-rose-400/80' : 'border-white/15'
+                    }`}
                 />
                 {errors.message && (
                   <p
@@ -431,18 +428,12 @@ export function ContactPage({
               </a>
             </div>
 
-            {/* Cidade/Estado & CNPJ */}
+            {/* Cidade/Estado  */}
             <dl className="mt-6 space-y-4 border-t border-white/10 pt-6 text-base">
               <div>
                 <dt className="text-sm text-slate-300">Cidade / Estado</dt>
                 <dd className="mt-0.5 font-semibold text-white">
                   {COMPANY_INFO.cityState}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-sm text-slate-300">CNPJ</dt>
-                <dd className="mt-0.5 font-mono text-base font-medium text-white">
-                  {COMPANY_INFO.cnpj}
                 </dd>
               </div>
             </dl>

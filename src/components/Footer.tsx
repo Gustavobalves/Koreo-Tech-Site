@@ -89,9 +89,6 @@ export function Footer({ onNavigate, onNavigateSection }: FooterProps) {
                 </a>
               </li>
               <li>{COMPANY_INFO.cityState}</li>
-              <li className="font-mono text-sm text-slate-200">
-                CNPJ: {COMPANY_INFO.cnpj}
-              </li>
               <li className="pt-2 flex flex-wrap gap-5 text-sm">
                 <button
                   type="button"
